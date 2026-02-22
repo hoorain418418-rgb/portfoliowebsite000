@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoorain | Web Developer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    padding:20px;
+    display:flex;
+    justify-content:center;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#333;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.section{
+    margin-bottom:30px;
+}
+
+.section h2{
+    margin-bottom:10px;
+    color:#764ba2;
+}
+
+.section p{
+    line-height:1.6;
+    margin-bottom:10px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.project-box{
+    background:#f3f4ff;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.project-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project-box a{
+    text-decoration:none;
+    background:#764ba2;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    display:inline-block;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.project-box a:hover{
+    background:#667eea;
+}
+
+.contact-info p{
+    margin-bottom:5px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input, textarea{
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:12px;
+    border:none;
+    background:#764ba2;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#667eea;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    color:#777;
+    font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:600px){
+    .container{
+        padding:20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hoorain</h1>
+    <div class="subtitle">Creative Web Developer | HTML • CSS • JavaScript</div>
+
+    <!-- About Me -->
+    <div class="section">
+        <h2>About Me</h2>
+        <p>Hello! I'm Hoorain, a passionate web developer who loves building responsive and user-friendly websites. I enjoy turning ideas into real digital experiences using modern web technologies.</p>
+    </div>
+
+    <!-- Career & Goals -->
+    <div class="section">
+        <h2>My Career & Goals</h2>
+        <p>I am building my career as a professional front-end developer. I have created multiple projects including calculators, ATM machines, food websites, and portfolio designs.</p>
+        <p>My goal is to become a full-stack developer and work with international clients while continuously improving my skills.</p>
+    </div>
+
+    <!-- Projects -->
+    <div class="section">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-box">
+                <h3>Unit Converter</h3>
+                <a href="https://hoorain418418-rgb.github.io/unitconvertor000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>ATM Machine</h3>
+                <a href="https://hoorain418418-rgb.github.io/atmmachine000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Calculator</h3>
+                <a href="https://hoorain418418-rgb.github.io/calculator/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Functions Project</h3>
+                <a href="https://hoorain418418-rgb.github.io/function000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>HTML Questions</h3>
+                <a href="https://hoorain418418-rgb.github.io/htmlqs000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Unicorp Website</h3>
+                <a href="https://hoorain418418-rgb.github.io/unicorpwebsite000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Own Website</h3>
+                <a href="https://hoorain418418-rgb.github.io/ownwebsite000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Table & Form</h3>
+                <a href="https://hoorain418418-rgb.github.io/tableandform000/" target="_blank">View Website</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Recipe Website</h3>
+                <a href="https://hoorain418418-rgb.github.io/recipie000/" target="_blank">View Website</a>
+            </div>
+
+        </div>
+        <div class="project-box">
+                <h3>Final website</h3>
+                <a href="https://hoorain418418-rgb.github.io/finalwbsite000/"></a>
+            </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="section">
+        <h2>Contact Me</h2>
+        <div class="contact-info">
+            <p><strong>Email:</strong> yourname@email.com</p>
+            <p><strong>Location:</strong> Pakistan</p>
+        </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="section">
+        <h2>Send Me a Message</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <footer>
+        © 2026 Hoorain | All Rights Reserved
+    </footer>
+
+</div>
+
+</body>
+</html>
